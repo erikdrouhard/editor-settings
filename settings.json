@@ -1,0 +1,65 @@
+{
+  "editor.fontFamily": "MonoLisa",
+  "editor.fontSize": 14,
+  "editor.fontLigatures": true,
+  "editor.lineHeight": 0,
+  "editor.fontWeight": "400",
+  "editor.formatOnSave": true,
+  "editor.minimap.enabled": false,
+  "editor.wordWrap": "on",
+  "workbench.iconTheme": "vscode-icons",
+  "workbench.sideBar.location": "left",
+  "explorer.openEditors.visible": 0,
+  "editor.tabSize": 2,
+  "workbench.settings.editor": "json",
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  // native bracket pair colors
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": "active",
+  // "js/ts.implicitProjectConfig.checkJs": true,
+  "prettier.requireConfig": true,
+  "editor.formatOnPaste": true,
+  "editor.formatOnType": true,
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  // using emmet in jsx
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "breadcrumbs.enabled": false,
+  "terminal.integrated.fontSize": 14,
+  "editor.inlineSuggest.enabled": true,
+  "github.copilot.enable": {
+    "*": false
+  },
+  "git.ignoreMissingGitWarning": true,
+  "workbench.colorTheme": "GitHub Light Default",
+  "prisma.showPrismaDataPlatformNotification": false,
+  "github.copilot.editor.enableAutoCompletions": true,
+  "github.copilot.chat.codeGeneration.useInstructionFiles": true,
+  "editor.cursorStyle": "block",
+  "editor.accessibilitySupport": "off",
+  "git.autofetch": true,
+  "workbench.startupEditor": "none",
+  "[markdown]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "amp.url": "https://ampcode.com/",
+  "chat.mcp.autostart": "newAndOutdated",
+  "amp.tab.enabled": true
+}G
